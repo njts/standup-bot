@@ -1,0 +1,14 @@
+# Stand-up bot settings. Tokens and keys come from the environment, never from this file.
+team: Platform team
+
+summary:
+  model: gpt-3.5-turbo
+  temperature: 0.2
+  max_tokens: 500
+
+database:
+  # DATABASE_URL in the environment overrides this.
+  url: sqlite:///standups.db
+
+# Stand-ups older than this are deleted when the bot starts.
+retention_days: 90
